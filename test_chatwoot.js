@@ -17,3 +17,4 @@ const axios = require("axios");
     console.error("❌ Erro ao conectar:", e.response?.data || e.message);
   }
 })();
+
